@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Dharanya 👋
 
-<!--
-**Dharanya-Natarajan/Dharanya-Natarajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Computer Science Student
 
-Here are some ideas to get you started:
+💻 Skills
+- Java
+- HTML
+- CSS
+- Problem Solving/Logical Thinking
+- Type writing
+- Communication Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- Data Structures and Algorithms
+- Full-Stack Development
+
+📫 Contact
+- Email: dharanyanatarajan944@gmail.com
